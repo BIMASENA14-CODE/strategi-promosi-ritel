@@ -1,0 +1,4 @@
+skenario,ubah_anggaran,ubah_penjualan,penjualan_bawah,penjualan_atas,ubah_laba,kategori_ditambah,kategori_dikurangi,kategori_tetap
+Hemat,-0.0505871,0.012703,0.00954904,0.0161354,0.0440271,10,26,3
+Anggaran tetap,-0.000423981,0.015842,0.0120279,0.019519,0.027373,11,25,3
+Agresif,0.0584124,0.017958,0.0140563,0.0217928,0.00353527,21,18,0

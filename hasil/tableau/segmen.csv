@@ -1,0 +1,6 @@
+segmen,jumlah_pelanggan,total_penjualan,rata_belanja,rata_kunjungan,persen_menerima_kampanye,persen_tukar_kupon,persen_penjualan,persen_pelanggan
+Pelanggan utama,413,1.82494e+06,4418.74,144.884,0.968523,0.460048,0.442486,0.167478
+Belanja besar,804,1.67608e+06,2084.68,61.2015,0.90796,0.2301,0.406393,0.326034
+Pelanggan ringan,820,386862,471.783,19.0415,0.263415,0.0121951,0.093801,0.332522
+"Sering datang, belanja kecil",192,155415,809.454,60.599,0.796875,0.109375,0.0376829,0.0778589
+Sudah lama tidak datang,237,80991.1,341.735,14.0211,0.253165,0.0168776,0.0196376,0.0961071

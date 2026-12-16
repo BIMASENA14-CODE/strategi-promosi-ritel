@@ -1,0 +1,4 @@
+model,auc_validasi,auc_uji,average_precision_uji
+Regresi logistik,0.796865,0.804991,0.434284
+Gradient boosting,0.786604,0.803473,0.446585
+Urut belanja saja,0.628652,0.586524,0.147734

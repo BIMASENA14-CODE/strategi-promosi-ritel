@@ -1,0 +1,17 @@
+tipe,ukuran,nilai,batas_bawah,batas_atas
+Type A,Dampak terukur,2.83237,0.509619,4.95814
+Type A,Plasebo,2.63388,-0.25769,5.57387
+Type A,Dampak dikurangi plasebo,0.198491,-3.3728,3.35676
+Type A,Selisih mentah,31.4661,,
+Type B,Dampak terukur,0.0293538,-1.74758,1.80802
+Type B,Plasebo,1.79279,-0.326066,3.70962
+Type B,Dampak dikurangi plasebo,-1.76344,-4.40049,0.621036
+Type B,Selisih mentah,34.5104,,
+Type C,Dampak terukur,6.3297,2.15768,10.9794
+Type C,Plasebo,0.0203345,-4.0706,4.23764
+Type C,Dampak dikurangi plasebo,6.30937,0.197647,12.8767
+Type C,Selisih mentah,46.5444,,
+Semua,Dampak terukur,2.38747,0.755378,3.84318
+Semua,Plasebo,2.1649,0.0650818,4.03405
+Semua,Dampak dikurangi plasebo,0.222569,-2.25209,2.45132
+Semua,Selisih mentah,33.6782,,
